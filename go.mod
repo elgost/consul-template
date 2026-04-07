@@ -1,6 +1,6 @@
 module github.com/hashicorp/consul-template
 
-go 1.25.8
+go 1.26.1
 
 require (
 	dario.cat/mergo v1.0.2
